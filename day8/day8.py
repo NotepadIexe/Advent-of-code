@@ -1,14 +1,15 @@
-seed = "abcde"
-start = 1454
+# atb: rchfddcqnrchfnwd
+seed = "hrcqnwdf"
+start = 1454 + 100000000000000
 leng = 16
-goal = "dceacbed"
-nkey = None
 l = 1
-for x in range(start):
+while len(seed) < start-1+leng:
     a: str = ""
     for y in range(l,l+l):
         a = a + str(seed[y-1])
     a = a[::-1]
     seed = seed + a
-    l += 1
+    l += 1  
 print(seed[start-1:start+leng-1])
+
+
