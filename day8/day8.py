@@ -1,6 +1,6 @@
 # atb: rchfddcqnrchfnwd
 seed = "hrcqnwdf"
-start = 1454 + 100000000000000
+start = 1454 #+ 100000000000000
 leng = 16
 l = 1
 while len(seed) < start-1+leng:
